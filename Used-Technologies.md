@@ -5,5 +5,5 @@ We used PyCharm and Visual Studio code for building and debugging our mobile app
 <hr>
 
 ### For documentation
-For our presentation and documentation, we have used the Microsoft Word and Microsoft PowerPoint. For communication, we used Microsoft Teams, Git, and GitHub.
+For our presentation and documentation, we have used the Microsoft Word, Microsoft Excel and Microsoft PowerPoint. For communication, we used Microsoft Teams, Git, and GitHub.
 
