@@ -4,6 +4,6 @@
 We used PyCharm and Visual Studio code for building and debugging our mobile application. As programming languages we used React Native, Python, TypeScript, SQL. For the making of our database we used Supabase and TypeScript.
 <hr>
 
-### For website and documentation
+### For documentation
 For our presentation and documentation, we have used the Microsoft Word and Microsoft PowerPoint. For communication, we used Microsoft Teams, Git, and GitHub.
 
