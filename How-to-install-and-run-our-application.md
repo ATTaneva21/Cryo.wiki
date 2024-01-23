@@ -21,7 +21,7 @@ https://github.com/ATTaneva21/Cryo.git
 ```
 npm install
 ```
-<p>4. In the cmd write</p>
+<p>4. In cmd write</p>
 
 ```
 npx expo start
