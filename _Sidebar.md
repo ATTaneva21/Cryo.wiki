@@ -13,4 +13,5 @@
     </ul>
   </li>
   <li><a href="https://github.com/ATTaneva21/Cryo/wiki/How-to-install-and-run-our-application">How to install and run our application</a></li>
+  <li><a href="https://github.com/ATTaneva21/Cryo/wiki/Demo-screens">Demo screens</a></li>
 </ul>
