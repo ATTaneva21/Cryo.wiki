@@ -18,6 +18,7 @@ Hello! We are Cryo and this is our wiki page. Below you can look up more about o
         <li>For the documentation</li>
     </ul>
   </li>
+   <li><a href="https://github.com/ATTaneva21/Cryo/wiki/Demo-screens">Demo screens</a></li>
 </ul>
 
     
